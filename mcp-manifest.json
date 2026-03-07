@@ -1,5 +1,5 @@
 {
-  "name": "git-tool",
+  "name": "Git Safe",
   "description": "Safe git operations for AI agents",
   "version": "0.1.0",
   "init_dirs": [],
