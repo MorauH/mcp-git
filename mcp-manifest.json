@@ -1,0 +1,19 @@
+{
+  "name": "git-tool",
+  "description": "Safe git operations for AI agents",
+  "version": "0.1.0",
+  "init_dirs": [],
+  "ui_resources": [],
+  "subgroups": {
+    "read": {
+      "label": "Git Read",
+      "description": "Read-only git operations: diff, log, show, blame, ls-files",
+      "tools": ["git_diff", "git_log", "git_show", "git_blame", "git_ls_files"]
+    },
+    "write": {
+      "label": "Git Write",
+      "description": "Write git operations: add, commit, push (never --force)",
+      "tools": ["git_add", "git_commit", "git_push"]
+    }
+  }
+}

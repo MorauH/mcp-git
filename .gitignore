@@ -1,0 +1,16 @@
+# Rust / Cargo
+target/
+
+# Nix
+result
+result-*
+.direnv
+.envrc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
